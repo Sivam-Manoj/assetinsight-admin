@@ -41,6 +41,7 @@ export type PerformancePayload = {
   summary: {
     totalReports: number;
     totalLots: number;
+    estimatedValues?: Array<{ currency: string; amount: number }>;
     totalImages: number;
     activeCreators: number;
     readyReports: number;
